@@ -1,0 +1,1 @@
+divNoSQL is a library for save and load PHP data/objects named "nodes". The nodes can be organized into folders named "schemas". The nodes as a serialization of any PHP value and can be referenced by others nodes.
